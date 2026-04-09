@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vocab Master - Rapid Memorization</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="highlight">Vocab</span>Master
+            </div>
+            <div class="controls">
+                <div class="mode-toggle">
+                    <button id="study-mode-btn" class="active">Study</button>
+                    <button id="recall-mode-btn">Recall</button>
+                </div>
+                <div class="part-selector">
+                    <select id="part-select">
+                        <option value="1">Part 1 - Small Business</option>
+                        <option value="2">Part 2 - Customer Service</option>
+                        <option value="3">Part 3 - Teamwork</option>
+                        <option value="4">Part 4 - Communication</option>
+                        <option value="5">Part 5 - Motivation</option>
+                    </select>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div id="stats-bar" class="hidden">
+                <div class="stat-item">
+                    <span class="label">Progress</span>
+                    <div class="progress-track">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <span id="score-text">0 / 10 words</span>
+                </div>
+            </div>
+
+            <div id="text-canvas" class="text-canvas study-mode">
+                <!-- Text with highlights or inputs will be injected here -->
+                <div class="loading">Loading study material...</div>
+            </div>
+
+            <div class="action-footer">
+                <button id="reset-btn" class="btn-secondary">Reset</button>
+                <button id="hint-btn" class="btn-secondary hidden">Hint (1st Letter)</button>
+                <button id="check-all-btn" class="btn-primary hidden">Check Answers</button>
+            </div>
+        </main>
+
+        <div id="result-overlay" class="overlay hidden">
+            <div class="result-card">
+                <h2>Great Work!</h2>
+                <p id="result-message">You've mastered this part.</p>
+                <div class="result-stats">
+                    <div class="res-stat">
+                        <span id="res-score">10/10</span>
+                        <label>Accuracy</label>
+                    </div>
+                </div>
+                <button id="next-part-btn" class="btn-primary">Next Part</button>
+                <button id="close-overlay-btn" class="btn-secondary">Keep Practicing</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
